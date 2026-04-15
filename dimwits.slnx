@@ -1,0 +1,14 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Folder Name="/Solution/">
+    <File Path=".gitignore" />
+    <File Path="directory.build.props" />
+    <File Path="directory.build.targets" />
+    <File Path="README.md" />
+    <File Path="vcpkg.json" />
+  </Folder>
+  <Project Path="base/base.vcxproj" Id="5eac3ed6-b407-46ea-b762-15f59b237044" />
+  <Project Path="dimwits/dimwits.vcxproj" Id="e4d637b0-d1a9-4c4b-ad47-ae67e9e24c49" />
+</Solution>
